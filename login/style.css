@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0%;
+}
+
+body{
+    background: #6cdbd2;
+}
+
+header{
+    background-color: #6cdbd2;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border: 1px solid;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.55);
+}
+
+
+.geral{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.inpt{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+.inpt input{
+    margin-bottom: 20px;
+    width: 220px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 5px;
+    background: #89c4c3;
+    color:#000000 ;
+    border: 1px solid #334155 ;
+    border-color: #3b82f6;
+}
+
+.cadastro{
+    margin-bottom: 25px;
+    font-size: larger;
+}
+
+.a{
+    color: #000000;
+}
+
+.btn button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 8px;
+    background: #6becbf;
+    color: #706464;
+    font-size: large;
+    font-weight: 700;
+}
+
+.btn button:hover{
+    cursor: pointer;
+    background-color: #c2ccd8;
+}
+
+label{
+    color: #000000;
+}
+
+.logo{
+    padding: 15px;
+    width: 100px;
+}
+
+.msgm{
+    font-size: large;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
